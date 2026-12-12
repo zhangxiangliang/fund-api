@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "name": "tencent",
+      "ok": true,
+      "latencyMs": 851,
+      "checkedAt": "2026-12-12T06:04:26.461Z"
+    }
+  ]
+}
